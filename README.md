@@ -2,6 +2,8 @@
 
 A private laptop hub where my journals, schedule, books, notes, people, and meetings come together over time, so my own context is actually usable.
 
+This repo is a demo-safe version. It explains how the hub works and includes example record files, but none of my real personal data.
+
 ## Why I built it
 
 My Life is the home base on my laptop. It isn't a daily capture app, and I don't need to open it every day. Instead, things flow into it from the tools I already use: journal entries, my schedule, books and reading notes, and notes from meetings with friends and colleagues.
@@ -26,13 +28,15 @@ The laptop hub, using demo content.
 
 The flow: records from my everyday tools flow in, then become searchable and connected.
 
-## How it works
+## What's in this repo
 
-Information from the tools I already use is saved as simple, private files. My Life reads those files into one place on my laptop, where I can search, browse, review, and spot patterns. It's the review and reflection side of the system, while the Journal app handles quick capture.
+- `examples/` — example records across journals, ideas, people, meetings, books, and schedule that show the formats the hub reads (all made up).
+- `examples/SCHEMA.md` — a plain description of what each record type contains.
+- `docs/architecture.md` — a short walkthrough of how records flow into the hub and become searchable.
 
 ## Privacy
 
-This public repo uses demo content only. My real journals, people, schedule, and notes stay private and are not included here.
+This is a demo-safe version. My real journals, people, schedule, notes, and databases stay private and are not in this repo. The example records are invented.
 
 ## Built with AI assistance
 
