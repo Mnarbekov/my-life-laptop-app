@@ -45,5 +45,5 @@ I'm not a software developer. I knew the problem from my own daily friction, dec
 ## Related
 
 - Portfolio: https://www.mikhailnarbekov.com
-- Medium story: coming soon
+- Medium story: https://medium.com/@mikhail.narbekov/i-had-a-lot-of-useful-data-but-no-place-to-use-it-so-i-built-one-bbb570df9029
 - GitHub: https://github.com/Mnarbekov
